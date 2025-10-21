@@ -1,0 +1,8 @@
+setup.py
+SegundaEntrega_AlejoDuarte/cliente.py
+SegundaEntrega_AlejoDuarte/init.py
+SegundaEntrega_AlejoDuarte/main.py
+SegundaEntrega_AlejoDuarte.egg-info/PKG-INFO
+SegundaEntrega_AlejoDuarte.egg-info/SOURCES.txt
+SegundaEntrega_AlejoDuarte.egg-info/dependency_links.txt
+SegundaEntrega_AlejoDuarte.egg-info/top_level.txt
